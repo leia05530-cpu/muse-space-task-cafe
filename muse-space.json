@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "动森任务咖啡馆",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "任务管理",
+    "番茄钟",
+    "治愈"
+  ],
+  "summary": "任务看板加咖啡馆闲聊，做完任务赚铃钱买装饰",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

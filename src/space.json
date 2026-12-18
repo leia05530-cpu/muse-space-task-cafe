@@ -1,0 +1,8 @@
+{
+  "description": "动森风任务空间：任务看板、咖啡馆闲聊、番茄钟。",
+  "entry": "client/dist/index.html",
+  "name": "动森任务咖啡馆",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "task-cafe"
+}
